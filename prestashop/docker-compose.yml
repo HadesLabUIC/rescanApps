@@ -1,0 +1,21 @@
+version: '2'
+services:
+  web:
+    container_name: lim_prestashop_web
+    build: ./Dockerfiles/web/
+    ports:
+    - "8097:80"
+    volumes:
+    - ./web:/var/www/html/
+    tty: true
+    stdin_open: false
+  db:
+    container_name: lim_prestashop_db
+    build: ./Dockerfiles/db/
+    volumes:
+    - /var/lib/mysql/
+    tty: true
+    stdin_open: false
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_ROOT_HOST: 172.0.0.0/255.0.0.0
