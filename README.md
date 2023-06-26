@@ -6,7 +6,7 @@ You can find more details on ReScan's methodology, architecture etc. in our rese
 
 **_"ReScan: A Middleware Framework for Realistic and Robust Black-box Web Application Scanning"_** Kostas Drakonakis, Sotiris Ioannidis and Jason Polakis, NDSS 2023.
 
-If you use ReScan or the applications in your research please [cite](stub) our paper.
+If you use ReScan or the applications in your research please [cite](https://dblp.org/rec/conf/ndss/DrakonakisIP23.html?view=bibtex) our paper.
 
 **Setup**
 -
